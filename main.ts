@@ -6,7 +6,7 @@ const repoDir = dirname(fileURLToPath(import.meta.url));
 void repoDir;
 
 const entry =
-  "Midnight Chili-Jam Cheddar Melt: Toast 1 slice of sourdough until deep golden and crisp at the edges. While piping hot, spread 1 teaspoon butter edge to edge, then 1 tablespoon strawberry jam in a thin glossy layer. Blanket with 1/3 cup finely grated sharp cheddar, cover with an inverted plate for 1 minute until molten and slumped, then finish with a final 1/2-teaspoon dot of jam and a pinch of chili flakes. Eat at once for shattering crunch, salty cheese pull, sweet jam warmth, and a slow chili glow in every bite.";
+  "Midnight Salted-Caramel Milk Toast: Toast 1 slice of white bread until pale gold. Spread 1 teaspoon soft butter to the edges, then 2 tablespoons sweetened condensed milk in a thin, even sheet. Slide it into a dry skillet over medium heat for 60-90 seconds until the milk bubbles, turns glossy amber, and smells like warm toffee. Off the heat, shower with a pinch of flaky salt and 1/4 teaspoon cinnamon, then rest 20 seconds until the top sets with a faint crackle. Eat warm: crisp toast, crackly caramel, and a milky, salty-sweet center in every bite.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });

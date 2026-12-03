@@ -1,4 +1,4 @@
-# The Midnight Toast Recipe Contest — Midnight Chili-Jam Cheddar Melt
+# The Midnight Toast Recipe Contest — Midnight Salted-Caramel Milk Toast
 
 [![make.fun](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
 [![rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/doms99999/midnight-toast-recipe/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
@@ -6,19 +6,19 @@
 
 ## The entry
 
-> Midnight Chili-Jam Cheddar Melt: Toast 1 slice of sourdough until deep golden and crisp at the edges. While piping hot, spread 1 teaspoon butter edge to edge, then 1 tablespoon strawberry jam in a thin glossy layer. Blanket with 1/3 cup finely grated sharp cheddar, cover with an inverted plate for 1 minute until molten and slumped, then finish with a final 1/2-teaspoon dot of jam and a pinch of chili flakes. Eat at once for shattering crunch, salty cheese pull, sweet jam warmth, and a slow chili glow in every bite.
+> Midnight Salted-Caramel Milk Toast: Toast 1 slice of white bread until pale gold. Spread 1 teaspoon soft butter to the edges, then 2 tablespoons sweetened condensed milk in a thin, even sheet. Slide it into a dry skillet over medium heat for 60-90 seconds until the milk bubbles, turns glossy amber, and smells like warm toffee. Off the heat, shower with a pinch of flaky salt and 1/4 teaspoon cinnamon, then rest 20 seconds until the top sets with a faint crackle. Eat warm: crisp toast, crackly caramel, and a milky, salty-sweet center in every bite.
 
 ## Pitch
 
-The midnight toast that eats like a grilled cheese and a chili-jam tart at once: one slice of sourdough, four pantry staples, a glossy jam layer hiding under molten sharp cheddar, a pinch of chili flakes for a slow glow, and an inverted-plate steam melt any first-time cook can nail at 2 a.m. Sweet against salty against heat, shattering crunch against cheese pull — maximum craving, zero special equipment.
+A midnight toast that eats like salted-caramel brulee with no broiler and no blowtorch: one slice of white bread, a can of condensed milk, and ninety seconds in a dry skillet while the milk bubbles into glossy amber toffee. A pinch of flaky salt and cinnamon, a twenty-second rest for the crackle, and every bite lands crisp, crackly, and milky-sweet at once.
 
 ## Why it wins pairwise
 
-- **Compliance first:** exactly one slice of sourdough plus four ordinary pantry ingredients — butter, strawberry jam, sharp cheddar, chili flakes. The count is auditable at a glance, with a quantity for every ingredient, including the final 1/2-teaspoon jam dot and the pinch of chili flakes.
-- **Mouthwatering:** deep-golden crisp edges, a thin glossy jam layer, molten slumped cheddar, shattering crunch and cheese pull in the same bite, finished with a jam dot and a slow chili glow.
-- **Inventive twist:** jam hides *under* the cheese so sweet warmth meets salty melt, chili flakes turn the finish into a chili-jam glow, and the cheese melts under an inverted plate — a midnight steam-melt hack, not a broiler gamble.
-- **Beginner-proof:** toaster plus a plate, five short steps, one minute of covered melting, nothing to burn or flip.
-- **Tight:** one short recipe, no fussy extras — every word either builds flavour or tells the cook what to do next.
+- **Compliance first:** exactly one slice of white bread plus four shelf-stable pantry staples — butter, sweetened condensed milk, flaky salt, cinnamon. Every ingredient carries a quantity, and the count is auditable at a glance.
+- **Mouthwatering:** milk bubbling to glossy amber, a warm-toffee smell, a top that sets with a faint crackle, and a milky salty-sweet center against crisp toast.
+- **Inventive twist:** condensed milk caramelizes directly on the toast, turning a pantry can into a crackly caramel shell — a brulee effect with nothing but a skillet.
+- **Beginner-proof:** toaster plus one dry skillet, with visual cues (bubbles, amber colour, toffee smell) instead of guesswork, and a short rest that guarantees the crackle.
+- **Tight:** five short steps, no fussy extras — every word either builds flavour or tells the cook what to do next.
 
 ## Run
 
